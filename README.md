@@ -24,7 +24,7 @@ LinkPulse is a full-stack URL shortening and analytics platform that transforms 
 ![LinkPulse Analytics](screenshots/analytics.png)
 
 ### 4. QR Code Generator
-![LinkPulse QR Codes](screenshots/qr.png)
+![LinkPulse QR Codes](screenshots/qr-codes.png)
 
 ## 🛠️ Tech Stack
 
