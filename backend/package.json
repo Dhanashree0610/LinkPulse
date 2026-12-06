@@ -1,0 +1,23 @@
+
+{
+  "name": "linkpulse-backend",
+  "version": "1.0.0",
+  "description": "LinkPulse URL Shortener and Analytics Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "dependencies": {
+    "express": "*",
+    "mongoose": "*",
+    "cors": "*",
+    "dotenv": "*",
+    "bcryptjs": "*",
+    "jsonwebtoken": "*",
+    "nanoid": "*"
+  },
+  "devDependencies": {
+    "nodemon": "*"
+  }
+}
